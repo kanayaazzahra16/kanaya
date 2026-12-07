@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Korea Selatan Pasca-Perang Dingin — Kanaya Cherrilyn Azzahra (XII.7)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Newsreader"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            paper: '#F6F4EF',
+            cardbg: '#FFFFFF',
+            ink: '#1C1D21',
+            muted: '#5A5E6A',
+            accentblue: '#DCE6F7',
+            accentnavy: '#1E3A5F',
+            sandbadge: '#F3E7CE',
+            sandtext: '#7A561E',
+            borderwarm: '#E6E2D8'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F6F4EF;
+      color: #1C1D21;
+    }
+    .nav-active {
+      background-color: #DCE6F7;
+      color: #141B29;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-[#DCE6F7] selection:text-[#1C1D21]">
+
+  <!-- TOP HEADER BAR -->
+  <header class="sticky top-0 z-40 bg-[#F6F4EF]/95 backdrop-blur border-b border-borderwarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="py-2 text-[11px] font-semibold tracking-wider uppercase text-muted flex items-center gap-2 border-b border-borderwarm/60">
+        <span class="w-2 h-2 rounded-full bg-emerald-700 inline-block"></span>
+        <span>KAJIAN SEJARAH &amp; HUBUNGAN INTERNASIONAL ASIA TIMUR • 1991–2026</span>
+      </div>
+      <div class="h-16 flex items-center justify-between gap-4">
+        <a href="#beranda" class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-white border border-borderwarm flex items-center justify-center text-ink shadow-2xs">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+            </svg>
+          </span>
+          <div>
+            <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-ink block leading-none">
+              Korea Selatan Pasca-Perang Dingin
+            </span>
+            <span class="text-xs text-muted">Kanaya Cherrilyn Azzahra • Kelas : XII.7</span>
+          </div>
+        </a>
+
+        <!-- Desktop Quick Nav -->
+        <nav class="hidden lg:flex items-center gap-1 text-sm">
+          <a href="#beranda" class="px-3 py-2 rounded-xl hover:bg-white/80 transition">Beranda &amp; Lini Masa</a>
+          <a href="#dampak" class="px-3 py-2 rounded-xl hover:bg-white/80 transition">Analisis Dampak</a>
+          <a href="#studi-kasus" class="px-3 py-2 rounded-xl hover:bg-white/80 transition">Contoh &amp; Studi Kasus</a>
+          <a href="#bank-soal" class="px-3 py-2 rounded-xl hover:bg-white/80 transition">Bank Soal &amp; Pembahasan</a>
+          <a href="#arsip-kuis" class="px-3 py-2 rounded-xl hover:bg-white/80 transition">Arsip &amp; Kuis Evaluasi</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden w-10 h-10 rounded-xl bg-white border border-borderwarm flex items-center justify-center text-ink" aria-label="Buka Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Drawer Menu -->
+    <div id="mobileMenu" class="lg:hidden bg-[#F6F4EF] border-b border-borderwarm px-4 pb-5 pt-2 space-y-1.5">
+      <a href="#beranda" onclick="setActiveNav(this)" class="nav-link nav-active flex items-center gap-3 px-4 py-3 rounded-2xl text-[15px] transition">
+        <span>◎</span> <span>Beranda &amp; Lini Masa</span>
+      </a>
+      <a href="#dampak" onclick="setActiveNav(this)" class="nav-link flex items-center gap-3 px-4 py-3 rounded-2xl text-[15px] text-ink/85 hover:bg-white/70 transition">
+        <span>❖</span> <span>Analisis Dampak</span>
+      </a>
+      <a href="#studi-kasus" onclick="setActiveNav(this)" class="nav-link flex items-center gap-3 px-4 py-3 rounded-2xl text-[15px] text-ink/85 hover:bg-white/70 transition">
+        <span>❐</span> <span>Contoh &amp; Studi Kasus</span>
+      </a>
+      <a href="#bank-soal" onclick="setActiveNav(this)" class="nav-link flex items-center gap-3 px-4 py-3 rounded-2xl text-[15px] text-ink/85 hover:bg-white/70 transition">
+        <span>?</span> <span>Bank Soal &amp; Pembahasan</span>
+      </a>
+      <a href="#arsip-kuis" onclick="setActiveNav(this)" class="nav-link flex items-center gap-3 px-4 py-3 rounded-2xl text-[15px] text-ink/85 hover:bg-white/70 transition">
+        <span>▣</span> <span>Arsip &amp; Kuis Evaluasi</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-14">
+
+    <!-- ===================================================================== -->
+    <!-- 1. BERANDA & LINI MASA                                              -->
+    <!-- ===================================================================== -->
+    <section id="beranda" class="space-y-8">
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-10 shadow-2xs">
+        <span class="inline-block px-3.5 py-1.5 rounded-full bg-sandbadge text-sandtext text-[11px] font-bold tracking-wider uppercase mb-5">
+          MONOGRAF SEJARAH KONTEMPORER • 1991–2026
+        </span>
+
+        <h1 class="font-serif text-4xl sm:text-6xl font-normal text-ink leading-[1.08] mb-5">
+          Krisis Korea Selatan Pasca-Perang Dingin Hingga Era Kontemporer
+        </h1>
+
+        <p class="text-muted text-base sm:text-[17px] leading-relaxed mb-6">
+          Berakhirnya Perang Dingin pada awal 1990-an tidak otomatis membawa ketenangan bagi Semenanjung Korea. Korea Selatan menapaki jalur demokrasi dan industrialisasi cepat lewat dominasi <em>Chaebol</em>, namun berkali-kali terguncang oleh <strong>Krisis Finansial Asia &amp; IMF (1997)</strong>, eskalasi uji coba nuklir Korea Utara, skandal serta gejolak darurat militer domestik, hingga krisis demografi dan ketimpangan sosial masa kini.
+        </p>
+
+        <!-- Identitas Penyusun di Bagian Pertama -->
+        <div class="rounded-2xl bg-paper border border-borderwarm p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-muted font-semibold">Penyusun Kajian</p>
+            <p class="text-lg font-bold text-ink">Kanaya Cherrilyn Azzahra</p>
+          </div>
+          <div class="sm:text-right">
+            <p class="text-[11px] uppercase tracking-wider text-muted font-semibold">Rombongan Belajar</p>
+            <p class="text-base font-semibold text-accentnavy">Kelas : XII.7</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lini Masa Interaktif (1991 - Sekarang) -->
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-muted">Lini Masa Kronologis</span>
+            <h2 class="font-serif text-3xl text-ink mt-1">Tonggak Krisis &amp; Transformasi (1991–2026)</h2>
+          </div>
+          <span class="text-xs px-3 py-1.5 rounded-full bg-accentblue text-ink font-medium self-start">Klik periode untuk detail</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="timelineGrid"></div>
+
+        <div id="timelineDetailBox" class="mt-6 p-5 rounded-2xl bg-paper border border-borderwarm">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span id="tlYearBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-accentblue text-ink">1991</span>
+            <span id="tlKataKunci" class="text-xs font-semibold text-sandtext">Kata kunci: Nordpolitik &amp; PBB</span>
+          </div>
+          <h3 id="tlTitle" class="font-serif text-2xl text-ink mt-1">Keanggotaan PBB &amp; Era Pasca-Perang Dingin</h3>
+          <p id="tlDesc" class="text-sm text-muted mt-2 leading-relaxed">
+            Bersamaan dengan berakhirnya Perang Dingin global, Korea Selatan dan Korea Utara masuk PBB pada September 1991. Pertumbuhan ekonomi Korea Selatan melaju cepat, namun utang luar negeri jangka pendek sektor swasta/Chaebol mulai menumpuk.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2. ANALISIS DAMPAK                                                  -->
+    <!-- ===================================================================== -->
+    <section id="dampak" class="space-y-6">
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-muted">02 • Analisis Dampak</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-1 mb-3">Dampak Multidimensi Krisis Pasca-Perang Dingin</h2>
+        <p class="text-muted text-sm sm:text-base mb-6">
+          Krisis di Korea Selatan bersifat saling terkait: guncangan ekonomi memicu perubahan struktur ketenagakerjaan, yang kemudian memengaruhi politik domestik, relasi antar-Korea, dan pola keluarga modern.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-paper border border-borderwarm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-bold text-ink">Dampak Ekonomi &amp; Ketenagakerjaan</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-sandbadge text-sandtext font-semibold">IMF 1997 &amp; Chaebol</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-2">
+              Bailout IMF $58 miliar memaksa reformasi korporasi, kebangkrutan beberapa grup besar, dan berakhirnya budaya kerja seumur hidup (<em>lifetime employment</em>). Pekerja kontrak (<em>irregular workers</em>) meningkat dan memperlebar kesenjangan upah.
+            </p>
+            <p class="text-xs font-semibold text-ink">Kata kunci: Bailout IMF • Restrukturisasi Chaebol • Pekerja Kontrak</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-paper border border-borderwarm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-bold text-ink">Dampak Geopolitik &amp; Keamanan</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-accentblue text-ink font-semibold">Nuklir &amp; Aliansi</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-2">
+              Uji coba nuklir dan rudal Korea Utara membuat keamanan Semenanjung Korea fluktuatif—dari fase <em>Sunshine Policy</em> dan KTT Panmunjom hingga penolakan reunifikasi damai oleh Pyongyang dan penguatan kerja sama keamanan trilateral Seoul–AS–Jepang.
+            </p>
+            <p class="text-xs font-semibold text-ink">Kata kunci: Sunshine Policy • Denuklirisasi • Aliansi Trilateral</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-paper border border-borderwarm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-bold text-ink">Dampak Politik &amp; Demokrasi</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-sandbadge text-sandtext font-semibold">Kedaulatan Sipil</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-2">
+              Demokrasi Korea Selatan terbukti tangguh secara konstitusional namun rentan terhadap polarisasi tajam, skandal kekuasaan (pemakzulan 2017), serta krisis deklarasi darurat militer dan pemakzulan akhir 2024–2025 yang dihadapi melalui mekanisme parlemen dan aksi warga.
+            </p>
+            <p class="text-xs font-semibold text-ink">Kata kunci: Revolusi Lilin • Akuntabilitas Konstitusi • Polarisasi</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-paper border border-borderwarm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-bold text-ink">Dampak Sosial &amp; Demografi</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-accentblue text-ink font-semibold">Krisis Populasi</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-2">
+              Mahalnya biaya perumahan di kawasan metropolitan Seoul, tekanan pendidikan, utang rumah tangga, dan ketidakpastian ekonomi mendorong angka kelahiran ke titik terendah global, memicu penuaan penduduk dan krisis tenaga kerja jangka panjang.
+            </p>
+            <p class="text-xs font-semibold text-ink">Kata kunci: Fertilitas Rendah • Biaya Hunian • Penuaan Penduduk</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. CONTOH & STUDI KASUS                                             -->
+    <!-- ===================================================================== -->
+    <section id="studi-kasus" class="space-y-6">
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-muted">03 • Contoh &amp; Studi Kasus</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-1 mb-6">Studi Kasus Empiris Krisis Korea Selatan</h2>
+
+        <div class="space-y-5">
+          <article class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-xs font-bold text-sandtext uppercase">Studi Kasus 1 • Ekonomi (1997–2001)</span>
+            <h3 class="font-serif text-2xl text-ink mt-1 mb-2">Gerakan Pengumpulan Emas (Geum-moeugi Undong) &amp; Pelunasan Dini IMF</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Ketika cadangan devisa menipis saat krisis 1997, jutaan warga Korea Selatan menyerahkan emas pribadi untuk dilebur dan diekspor demi menambah devisa negara. Langkah solidaritas sipil ini mendampingi reformasi perbankan dan restrukturisasi utang sehingga Korea Selatan melunasi pinjaman utama IMF pada Agustus 2001—tiga tahun lebih cepat dari jadwal.
+            </p>
+          </article>
+
+          <article class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-xs font-bold text-accentnavy uppercase">Studi Kasus 2 • Keamanan Regional (2010)</span>
+            <h3 class="font-serif text-2xl text-ink mt-1 mb-2">Insiden Kapal ROKS Cheonan &amp; Penembakan Pulau Yeonpyeong</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Pada Maret 2010, kapal korvet Angkatan Laut Korea Selatan ROKS Cheonan tenggelam di Laut Kuning yang menewaskan 46 pelaut, disusul penembakan artileri ke Pulau Yeonpyeong pada November 2010. Peristiwa ini menandai titik balik kerasnya ketegangan militer antar-Korea dan menghentikan banyak proyek kerja sama ekonomi lintas batas.
+            </p>
+          </article>
+
+          <article class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-xs font-bold text-sandtext uppercase">Studi Kasus 3 • Politik &amp; Demokrasi (2016–2025)</span>
+            <h3 class="font-serif text-2xl text-ink mt-1 mb-2">Uji Ketahanan Konstitusi: Dari Skandal 2016 hingga Gejolak Darurat Militer 2024–2025</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Dalam dua dekade terakhir, mekanisme pemakzulan dan Mahkamah Konstitusi Korea Selatan berkali-kali menjadi arena penyelesaian krisis politik puncak—mulai dari skandal korupsi yang berujung pemakzulan presiden pada 2017 hingga krisis penetapan darurat militer pada akhir 2024 yang ditolak parlemen dan berlanjut ke proses pemakzulan pada 2025.
+            </p>
+          </article>
+
+          <article class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-xs font-bold text-accentnavy uppercase">Studi Kasus 4 • Sosial-Demografi (Era 2020-an)</span>
+            <h3 class="font-serif text-2xl text-ink mt-1 mb-2">Paradox Kemajuan Ekonomi &amp; Resesi Kelahiran</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Meski menjadi eksportir teknologi, semikonduktor, dan budaya populer (<em>Hallyu</em>) kelas dunia, angka kesuburan total (TFR) Korea Selatan berada di bawah 0,8 anak per perempuan. Tingginya biaya membesarkan anak, persaingan akademik/karier, dan ketimpangan ekonomi menjadi faktor utama yang memaksa pemerintah menetapkan krisis demografi sebagai darurat nasional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. BANK SOAL & PEMBAHASAN SUPER LENGKAP (40 SOAL HOTS ANALISIS)      -->
+    <!-- ===================================================================== -->
+    <section id="bank-soal" class="space-y-6">
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-muted">04 • Bank Soal &amp; Pembahasan Super Lengkap</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-1 mb-2">40 Soal Analisis HOTS (4 Bagian × 10 Soal)</h2>
+        <p class="text-muted text-sm sm:text-base mb-6">
+          Seluruh 40 soal dirancang sebagai <strong>soal analisis tingkat sangat tinggi (HOTS)</strong>—menguji evaluasi kausalitas ganda, implikasi kebijakan, dilema struktural, dan sintesis lintas periode—terbagi rata ke dalam <strong>4 bagian (masing-masing 10 soal)</strong> dengan filter lapis kesulitan analisis dan pembahasan mendalam.
+        </p>
+
+        <!-- Kontrol Bagian (4 Bagian x 10 Soal) -->
+        <div class="mb-5">
+          <p class="text-xs font-bold uppercase tracking-wider text-muted mb-2">Pilih Bagian Soal Analisis (10 Soal per Bagian):</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="partButtons">
+            <button onclick="selectPart(1)" id="partBtn-1" class="part-btn px-4 py-3 rounded-2xl text-left border border-borderwarm bg-accentblue font-semibold text-sm transition">
+              Bagian 1 <span class="block text-xs font-normal text-muted">Soal No. 1–10 (HOTS Ekonomi)</span>
+            </button>
+            <button onclick="selectPart(2)" id="partBtn-2" class="part-btn px-4 py-3 rounded-2xl text-left border border-borderwarm bg-paper hover:bg-white font-semibold text-sm transition">
+              Bagian 2 <span class="block text-xs font-normal text-muted">Soal No. 11–20 (HOTS Geopolitik)</span>
+            </button>
+            <button onclick="selectPart(3)" id="partBtn-3" class="part-btn px-4 py-3 rounded-2xl text-left border border-borderwarm bg-paper hover:bg-white font-semibold text-sm transition">
+              Bagian 3 <span class="block text-xs font-normal text-muted">Soal No. 21–30 (HOTS Politik)</span>
+            </button>
+            <button onclick="selectPart(4)" id="partBtn-4" class="part-btn px-4 py-3 rounded-2xl text-left border border-borderwarm bg-paper hover:bg-white font-semibold text-sm transition">
+              Bagian 4 <span class="block text-xs font-normal text-muted">Soal No. 31–40 (HOTS Sosial-Masa Depan)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Spektrum HOTS (Semua HOTS, HOTS Kausalitas, HOTS Evaluasi, HOTS Sintesis) -->
+        <div class="mb-6 flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-paper border border-borderwarm">
+          <div class="flex flex-wrap items-center gap-2" id="diffButtons">
+            <span class="text-xs font-bold uppercase tracking-wider text-muted mr-1">Spektrum Analisis HOTS:</span>
+            <button onclick="selectDifficulty('ALL')" id="diff-ALL" class="diff-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-ink text-white transition">Semua HOTS (10)</button>
+            <button onclick="selectDifficulty('HOTS • Kausalitas')" id="diff-HOTS • Kausalitas" class="diff-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-borderwarm text-ink hover:bg-accentblue/60 transition">HOTS • Kausalitas</button>
+            <button onclick="selectDifficulty('HOTS • Evaluasi')" id="diff-HOTS • Evaluasi" class="diff-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-borderwarm text-ink hover:bg-accentblue/60 transition">HOTS • Evaluasi</button>
+            <button onclick="selectDifficulty('HOTS • Sintesis')" id="diff-HOTS • Sintesis" class="diff-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white border border-borderwarm text-ink hover:bg-accentblue/60 transition">HOTS • Sintesis</button>
+          </div>
+          <span id="questionCounterLabel" class="text-xs font-semibold text-muted">Menampilkan Bagian 1</span>
+        </div>
+
+        <!-- Ringkasan Fokus Pembahasan Bagian Aktif -->
+        <div id="partFocusBanner" class="mb-6 p-4 sm:p-5 rounded-2xl bg-accentblue/50 border border-accentnavy/20">
+          <p class="text-xs font-bold uppercase tracking-wider text-accentnavy mb-1">Fokus Pembahasan Analisis Bagian Ini</p>
+          <p id="partFocusText" class="text-sm text-ink leading-relaxed"></p>
+        </div>
+
+        <!-- Daftar Soal -->
+        <div id="questionsContainer" class="space-y-5"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. ARSIP & KUIS EVALUASI                                              -->
+    <!-- ===================================================================== -->
+    <section id="arsip-kuis" class="space-y-6">
+      <div class="bg-cardbg rounded-3xl border border-borderwarm p-6 sm:p-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-muted">05 • Arsip &amp; Kuis Evaluasi</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-1 mb-6">Arsip Ringkasan &amp; Kuis Evaluasi Analisis</h2>
+
+        <!-- Arsip Kata Kunci & Dokumen Ringkas -->
+        <div class="grid sm:grid-cols-3 gap-4 mb-8">
+          <div class="p-4 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-[11px] font-bold uppercase text-sandtext">Arsip I • Ekonomi</span>
+            <h3 class="font-bold text-ink mt-1">Krisis 1997 &amp; IMF</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Dana talangan $58 miliar, krisis nilai tukar Won, gerakan sumbangan emas, dan pelunasan lebih awal pada 2001.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-[11px] font-bold uppercase text-accentnavy">Arsip II • Keamanan</span>
+            <h3 class="font-bold text-ink mt-1">Semenanjung Korea</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Masuk PBB 1991, Sunshine Policy (2000), uji nuklir Korut &amp; insiden 2010, KTT 2018, hingga polarisasi modern.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-paper border border-borderwarm">
+            <span class="text-[11px] font-bold uppercase text-sandtext">Arsip III • Domestik</span>
+            <h3 class="font-bold text-ink mt-1">Politik &amp; Demografi</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Pemakzulan 2017, krisis darurat militer &amp; pemakzulan 2024–2025, ketimpangan Chaebol, dan angka kelahiran rendah.</p>
+          </div>
+        </div>
+
+        <!-- Kuis Evaluasi 5 Soal HOTS -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+              <h3 class="font-serif text-2xl text-ink">Kuis Evaluasi Analisis HOTS (5 Soal)</h3>
+              <p class="text-xs text-muted">Uji kemampuan analisis lintas krisis • Kanaya Cherrilyn Azzahra (XII.7)</p>
+            </div>
+            <button onclick="resetEvalQuiz()" class="px-3.5 py-2 rounded-xl bg-white border border-borderwarm text-xs font-semibold hover:bg-accentblue/50 transition">
+              Ulangi Kuis
+            </button>
+          </div>
+
+          <div id="evalQuizContainer" class="space-y-4"></div>
+
+          <div class="mt-5 pt-4 border-t border-borderwarm flex flex-wrap items-center justify-between gap-4">
+            <button onclick="gradeEvalQuiz()" class="px-5 py-2.5 rounded-xl bg-ink text-white text-sm font-semibold hover:opacity-90 transition">
+              Hitung Skor Evaluasi
+            </button>
+            <div id="evalScoreOutput" class="text-sm font-bold text-accentnavy">Skor belum dihitung</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-borderwarm py-8 px-4 text-center text-xs text-muted">
+    <p>Krisis Korea Selatan Pasca-Perang Dingin Hingga Sekarang • <strong>Kanaya Cherrilyn Azzahra</strong> — Kelas : XII.7</p>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // DATA LINI MASA
+    // =========================================================================
+    const timelines = [
+      {
+        year: "1991",
+        title: "Keanggotaan PBB & Era Pasca-Perang Dingin",
+        tag: "Kata kunci: Nordpolitik & PBB",
+        desc: "Bersamaan dengan berakhirnya Perang Dingin global, Korea Selatan dan Korea Utara masuk PBB pada September 1991. Pertumbuhan ekonomi Korea Selatan melaju cepat, namun utang luar negeri jangka pendek sektor swasta/Chaebol mulai menumpuk."
+      },
+      {
+        year: "1993–1994",
+        title: "Krisis Nuklir Semenanjung Korea Pertama",
+        tag: "Kata kunci: Program Nuklir & Diplomasi",
+        desc: "Ketegangan meningkat akibat program nuklir Korea Utara setelah kehilangan dukungan blok Soviet, memicu krisis diplomatik dan keamanan yang diwarnai perundingan intensif."
+      },
+      {
+        year: "1997–2001",
+        title: "Krisis Finansial Asia & Bailout IMF",
+        tag: "Kata kunci: $58 Miliar & Gerakan Emas",
+        desc: "Krisis mata uang dan kebangkrutan konglomerat menyeret Korea Selatan ke program penyelamatan IMF ($58 miliar), PHK massal, dan solidaritas pengumpulan emas warga hingga pelunasan awal pada 2001."
+      },
+      {
+        year: "2000–2010",
+        title: "Sunshine Policy hingga Eskalasi Militer 2010",
+        tag: "Kata kunci: KTT 2000 & Insiden 2010",
+        desc: "KTT Antar-Korea 2000 membuka harapan rekonsiliasi, namun uji coba nuklir Korea Utara (2006) serta insiden ROKS Cheonan dan Pulau Yeonpyeong (2010) kembali mengeraskan posisi keamanan."
+      },
+      {
+        year: "2016–2025",
+        title: "Gelombang Pemakzulan & Gejolak Darurat Militer",
+        tag: "Kata kunci: Konstitusi & Revolusi Lilin",
+        desc: "Demokrasi Korea Selatan diuji melalui aksi massa damai dan pemakzulan presiden pada 2017, serta krisis politik akibat deklarasi darurat militer singkat pada Desember 2024 yang berlanjut ke proses pemakzulan pada 2025."
+      },
+      {
+        year: "Kini (2020-an)",
+        title: "Krisis Demografi, Ketimpangan & Polarisasi Baru",
+        tag: "Kata kunci: Fertilitas Rendah & Chaebol",
+        desc: "Di tengah kekuatan industri dan budaya global, Korea Selatan menghadapi salah satu tingkat kelahiran terendah di dunia, biaya hunian tinggi, ketimpangan ekonomi, dan pergeseran doktrin perbatasan Korea Utara."
+      }
+    ];
+
+    function renderTimelines() {
+      const grid = document.getElementById("timelineGrid");
+      grid.innerHTML = timelines.map((item, idx) => `
+        <button onclick="selectTimeline(${idx})" id="tlCard-${idx}" class="text-left p-4 rounded-2xl border transition ${idx === 0 ? 'bg-accentblue/60 border-accentnavy/30' : 'bg-paper border-borderwarm hover:bg-white'}">
+          <span class="text-xs font-bold text-accentnavy">${item.year}</span>
+          <h3 class="font-bold text-sm text-ink mt-1 leading-snug">${item.title}</h3>
+        </button>
+      `).join("");
+    }
+
+    function selectTimeline(idx) {
+      const item = timelines[idx];
+      document.querySelectorAll("#timelineGrid button").forEach((btn, i) => {
+        btn.className = `text-left p-4 rounded-2xl border transition ${i === idx ? 'bg-accentblue/60 border-accentnavy/30' : 'bg-paper border-borderwarm hover:bg-white'}`;
+      });
+      document.getElementById("tlYearBadge").textContent = item.year;
+      document.getElementById("tlKataKunci").textContent = item.tag;
+      document.getElementById("tlTitle").textContent = item.title;
+      document.getElementById("tlDesc").textContent = item.desc;
+    }
+
+    // =========================================================================
+    // DATA 40 SOAL ANALISIS HOTS (4 BAGIAN x 10 SOAL)
+    // =========================================================================
+    const partFocusInfo = {
+      1: "Bagian 1 (Soal 1–10): Analisis HOTS mendalam mengenai transisi pasca-Perang Dingin 1991, kerapuhan struktural utang jangka pendek Chaebol, kondisi bailout IMF 1997, solidaritas Geum-moeugi Undong, dan transformasi ketenagakerjaan pasca-krisis.",
+      2: "Bagian 2 (Soal 11–20): Analisis HOTS mendalam mengenai persistensi rivalitas Semenanjung Korea pasca-1991, dinamika Sunshine Policy vs eskalasi nuklir/insiden 2010, diplomasi Panmunjom, hingga perubahan doktrin Korea Utara dan arsitektur keamanan trilateral.",
+      3: "Bagian 3 (Soal 21–30): Analisis HOTS mendalam mengenai ketahanan mekanisme konstitusional di tengah polarisasi politik akut, relasi kekuasaan-konglomerat, dinamika gerakan massa sipil (Revolusi Lilin), serta krisis darurat militer dan pemakzulan 2024–2025.",
+      4: "Bagian 4 (Soal 31–40): Analisis HOTS mendalam mengenai paradoks kemajuan ekonomi/budaya global dengan krisis kelahiran terendah, biaya hunian dan dualisme pasar kerja Chaebol-UKM, serta dilema kebijakan lintas generasi di era kontemporer."
+    };
+
+    const bankQuestions = [
+      // ---------------- BAGIAN 1: EKONOMI & KRISIS IMF (No. 1 - 10) ----------------
+      {
+        id: 1, part: 1, diff: "HOTS • Kausalitas",
+        q: "Meskipun Korea Selatan mencatat pertumbuhan PDB tinggi dan resmi bergabung dengan OECD pada 1996, mengapa negara ini justru kolaps secara finansial pada 1997? Analisis kausalitas paling tepat terletak pada...",
+        options: [
+          "Liberalisasi arus modal jangka pendek yang tidak diimbangi pengawasan risiko dan ketimpangan jatuh tempo utang luar negeri swasta/Chaebol terhadap cadangan devisa",
+          "Penghapusan seluruh industri manufaktur ekspor sebelum krisis mata uang regional terjadi",
+          "Keputusan sepihak PBB untuk membekukan seluruh rekening bank sentral Korea Selatan",
+          "Ketergantungan penuh pada bantuan pangan darurat akibat gagal panen nasional"
+        ],
+        ans: 0,
+        keyword: "Mismatch jatuh tempo utang & liberalisasi finansial",
+        exp: "Ekspansi agresif konglomerat yang dibiayai utang luar negeri jangka pendek menciptakan kerentanan likuiditas ketika kepanikan investor menarik modal keluar pada 1997."
+      },
+      {
+        id: 2, part: 1, diff: "HOTS • Evaluasi",
+        q: "Kondisionalitas program penyelamatan IMF ($58 miliar) pada akhir 1997 mewajibkan pengetatan fiskal/moneter serta restrukturisasi korporasi dan perbankan. Evaluasi paling kritis terhadap dampak awal kebijakan ini adalah...",
+        options: [
+          "Menekan inflasi dan mengembalikan kepercayaan investor asing secara bertahap, namun memperparah kontraksi ekonomi jangka pendek, kebangkrutan usaha, dan pengangguran",
+          "Menghilangkan seluruh utang luar negeri dalam satu kuartal tanpa menimbulkan dislokasi sosial",
+          "Memperkuat monopoli tanpa pengawasan bagi seluruh perusahaan yang gagal bayar",
+          "Menghapus kebutuhan reformasi tata kelola perusahaan dan transparansi perbankan"
+        ],
+        ans: 0,
+        keyword: "Dilema stabilisasi makro vs kontraksi sosial",
+        exp: "Kebijakan pengetatan awal menstabilkan neraca eksternal dalam jangka menengah, tetapi memperberat tekanan resesi dan PHK pada fase awal krisis."
+      },
+      {
+        id: 3, part: 1, diff: "HOTS • Sintesis",
+        q: "Gerakan Pengumpulan Emas (Geum-moeugi Undong) pada 1998 bernilai material sekitar $2,13 miliar—lebih kecil dibanding paket IMF $58 miliar. Mengapa peristiwa ini tetap signifikan secara historis-sosiologis?",
+        options: [
+          "Karena memobilisasi legitimasi moral dan solidaritas kolektif warga yang memperkuat kohesi sosial di tengah guncangan nasional dan kecemasan kehilangan kedaulatan ekonomi",
+          "Karena menggantikan seluruh fungsi bank sentral dan cadangan devisa resmi negara",
+          "Karena membuktikan bahwa krisis 1997 tidak menimbulkan penderitaan ekonomi bagi rumah tangga",
+          "Karena menghapus kewajiban reformasi struktur utang perusahaan besar"
+        ],
+        ans: 0,
+        keyword: "Solidaritas sipil & legitimasi pemulihan",
+        exp: "Nilai simbolis dan kohesi sosial dari sumbangan jutaan warga memperkuat rasa memiliki bersama dalam menghadapi krisis nasional."
+      },
+      {
+        id: 4, part: 1, diff: "HOTS • Kausalitas",
+        q: "Berakhirnya pola 'pekerjaan seumur hidup' pasca-1997 dan meluasnya tenaga kerja kontrak (irregular workers) memicu perubahan struktural jangka panjang berupa...",
+        options: [
+          "Dualisme pasar tenaga kerja dengan kesenjangan upah, jaminan sosial, dan stabilitas karier yang tajam antara pekerja reguler dan non-reguler",
+          "Penghapusan perbedaan keterampilan dan produktivitas antarsektor ekonomi",
+          "Penurunan partisipasi pendidikan tinggi karena seluruh pekerjaan dijamin negara seumur hidup",
+          "Hilangnya ketimpangan pendapatan antar-generasi di perkotaan"
+        ],
+        ans: 0,
+        keyword: "Dualisme tenaga kerja & kesenjangan upah",
+        exp: "Fleksibilisasi ketenagakerjaan pasca-1997 menciptakan segmentasi tajam antara pekerja berstatus tetap/terlindungi dan pekerja kontrak dengan perlindungan lebih rendah."
+      },
+      {
+        id: 5, part: 1, diff: "HOTS • Evaluasi",
+        q: "Pelunasan pinjaman pokok IMF pada Agustus 2001—tiga tahun lebih cepat dari jadwal—sering dipuji sebagai keberhasilan pemulihan. Namun, dari perspektif ekonomi politik, kritik paling tajam terhadap narasi ini adalah...",
+        options: [
+          "Pelunasan cepat tidak otomatis menyelesaikan ketimpangan struktural antar-Chaebol dan UKM serta beban utang rumah tangga yang mengakar pasca-krisis",
+          "Pelunasan tersebut menyebabkan Korea Selatan keluar dari perdagangan global",
+          "Pelunasan tersebut membuktikan bahwa krisis 1997 hanya fiksi statistik",
+          "Pelunasan tersebut memaksa Korea Selatan menghentikan seluruh inovasi teknologi"
+        ],
+        ans: 0,
+        keyword: "Pemulihan utang negara vs ketimpangan mikro",
+        exp: "Keberhasilan melunasi pinjaman utama IMF menunjukkan pemulihan neraca negara, tetapi persoalan struktural distribusi ekonomi dan ketenagakerjaan tetap berlanjut."
+      },
+      {
+        id: 6, part: 1, diff: "HOTS • Sintesis",
+        q: "Bila membandingkan krisis finansial 1997 dengan guncangan ekonomi global setelahnya, apa perbedaan mendasar dari sumber kerentanan awal Korea Selatan pada 1997?",
+        options: [
+          "Kerentanan 1997 berakar kuat pada akumulasi utang luar negeri jangka pendek sektor swasta/konglomerat dan kelemahan pengawasan finansial domestik sebelum krisis meledak",
+          "Krisis 1997 dipicu semata-mata oleh embargo minyak global tanpa masalah neraca finansial",
+          "Krisis 1997 terjadi karena surplus cadangan devisa yang terlalu besar tanpa utang luar negeri",
+          "Krisis 1997 tidak memengaruhi sektor perbankan dan nilai tukar Won"
+        ],
+        ans: 0,
+        keyword: "Kerentanan neraca utang & pengawasan",
+        exp: "Krisis 1997 sangat dipengaruhi struktur pendanaan utang jangka pendek dan tata kelola risiko di sektor korporasi serta keuangan."
+      },
+      {
+        id: 7, part: 1, diff: "HOTS • Kausalitas",
+        q: "Mengapa kebangkrutan beberapa konglomerat besar pada 1997–1999 (seperti Hanbo dan Daewoo) berdampak sistemik jauh melampaui kerugian satu perusahaan?",
+        options: [
+          "Karena keterkaitan rantai pasok, pinjaman silang, dan eksposur bank domestik yang luas sehingga gagal bayar satu grup mengguncang stabilitas sistem keuangan",
+          "Karena konglomerat tersebut merupakan satu-satunya pemilik lahan pertanian di Korea Selatan",
+          "Karena kebangkrutan perusahaan swasta otomatis membatalkan seluruh perjanjian dagang internasional",
+          "Karena tidak ada mekanisme hukum kepailitan di Korea Selatan"
+        ],
+        ans: 0,
+        keyword: "Efek sistemik rantai pasok & kredit bank",
+        exp: "Skala besar dan keterkaitan kredit konglomerat membuat kesulitan satu grup besar menyebar ke bank pemberi pinjaman dan jaringan pemasok."
+      },
+      {
+        id: 8, part: 1, diff: "HOTS • Evaluasi",
+        q: "Dalam mengevaluasi peran konglomerat (Chaebol) dalam krisis dan kebangkitan Korea Selatan pasca-Perang Dingin, pernyataan paling berimbang adalah...",
+        options: [
+          "Chaebol mendorong skala industri dan ekspor global, namun konsentrasi kekuasaan ekonomi dan utang berisiko memicu kerentanan sistemik serta ketimpangan dengan UKM",
+          "Chaebol selalu merugikan ekonomi sejak 1960-an tanpa kontribusi ekspor atau teknologi",
+          "Chaebol sepenuhnya tidak terkait dengan dinamika ketenagakerjaan dan kesenjangan ekonomi",
+          "Chaebol telah dibubarkan seluruhnya setelah krisis 1997"
+        ],
+        ans: 0,
+        keyword: "Ambivalensi peran Chaebol: kapasitas vs ketimpangan",
+        exp: "Analisis seimbang mengakui kekuatan industri dan ekspor Chaebol sekaligus menyoroti risiko konsentrasi ekonomi dan kesenjangan dengan usaha kecil-menengah."
+      },
+      {
+        id: 9, part: 1, diff: "HOTS • Sintesis",
+        q: "Bagaimana transformasi ekonomi Korea Selatan pasca-1997 menggeser sumber pertumbuhan dari padat karya murah menuju industri bernilai tambah tinggi, dan apa konsekuensi sosialnya?",
+        options: [
+          "Meningkatkan daya saing teknologi dan ekspor, namun menuntut kualifikasi tinggi serta memperketat persaingan kerja bagi kelompok berpendidikan/keterampilan terbatas",
+          "Menghapus kebutuhan pendidikan dan pelatihan keterampilan di seluruh sektor",
+          "Menurunkan standar kualitas produk ekspor secara sistematis",
+          "Menghentikan urbanisasi ke kota-kota besar"
+        ],
+        ans: 0,
+        keyword: "Upgrading industri & seleksi keterampilan",
+        exp: "Pergeseran ke industri berteknologi dan bernilai tambah lebih tinggi meningkatkan produktivitas agregat, tetapi memperbesar premi keterampilan dan persaingan akses kerja."
+      },
+      {
+        id: 10, part: 1, diff: "HOTS • Evaluasi",
+        q: "Jika sebuah negara pasca-krisis moneter hanya mengandalkan pengetatan anggaran tanpa memperkuat jaring pengaman sosial, dampak jangka menengah yang paling mungkin muncul adalah...",
+        options: [
+          "Peningkatan kerentanan rumah tangga miskin dan kelas menengah bawah serta potensi instabilitas sosial-politik akibat beban penyesuaian yang tidak merata",
+          "Penghapusan kemiskinan absolut secara otomatis dalam satu tahun",
+          "Stabilitas politik tanpa perdebatan mengenai keadilan distribusi beban",
+          "Penurunan permintaan terhadap seluruh layanan publik"
+        ],
+        ans: 0,
+        keyword: "Distribusi beban penyesuaian & stabilitas sosial",
+        exp: "Penyesuaian ekonomi tanpa perlindungan sosial memadai membebani kelompok rentan secara tidak proporsional dan dapat memicu gejolak sosial-politik."
+      },
+
+      // ---------------- BAGIAN 2: GEOPOLITIK & KEAMANAN SEMENANJUNG (No. 11 - 20) ----------------
+      {
+        id: 11, part: 2, diff: "HOTS • Kausalitas",
+        q: "Mengapa berakhirnya Perang Dingin pada awal 1990-an justru mendorong Korea Utara mempercepat program nuklirnya dari perspektif keamanan rezim?",
+        options: [
+          "Hilangnya payung perlindungan dan dukungan ekonomi blok Soviet menggeser kalkulasi keamanan Pyongyang menuju penangkalan asimetris berbasis senjata nuklir",
+          "Karena Korea Utara menyerahkan seluruh kedaulatannya kepada PBB pada 1991",
+          "Karena Korea Selatan dan Amerika Serikat menghentikan seluruh latihan pertahanan bersama secara permanen",
+          "Karena Korea Utara mengalami surplus energi fosil yang melimpah tanpa sanksi"
+        ],
+        ans: 0,
+        keyword: "Pergeseran keseimbangan pasca-Soviet & deterrence",
+        exp: "Perubahan keseimbangan kekuatan global pasca-1991 membuat Pyongyang memandang kapabilitas nuklir sebagai instrumen penangkalan dan tawar-menawar utama."
+      },
+      {
+        id: 12, part: 2, diff: "HOTS • Evaluasi",
+        q: "Sunshine Policy dan KTT Antar-Korea 2000 membuka ruang dialog dan kerja sama ekonomi, namun gagal mencapai denuklirisasi permanen. Evaluasi paling akurat atas keterbatasan pendekatan ini adalah...",
+        options: [
+          "Pendekatan engagement menghadapi hambatan struktural berupa agenda keamanan strategis Pyongyang, dinamika politik domestik Seoul, serta perubahan sikap pemerintahan AS",
+          "Karena Korea Selatan tidak pernah mengirimkan delegasi resmi ke pertemuan antar-Korea",
+          "Karena kerja sama ekonomi antar-Korea dilarang oleh seluruh negara tetangga secara permanen",
+          "Karena Korea Utara telah menghentikan seluruh program rudal sejak 1995"
+        ],
+        ans: 0,
+        keyword: "Batas engagement di tengah kalkulasi keamanan",
+        exp: "Interaksi ekonomi dan diplomatik tidak otomatis mengubah kepentingan keamanan inti Korea Utara ketika dukungan politik domestik dan regional turut berubah."
+      },
+      {
+        id: 13, part: 2, diff: "HOTS • Kausalitas",
+        q: "Insiden tenggelamnya ROKS Cheonan dan penembakan Pulau Yeonpyeong pada 2010 berdampak tajam terhadap relasi antar-Korea karena...",
+        options: [
+          "Menghadirkan korban jiwa langsung dalam konfrontasi bersenjata sehingga meruntuhkan kepercayaan minimal dan menghentikan proyek kerja sama sensitif keamanan",
+          "Menghasilkan perjanjian reunifikasi damai yang berlaku seketika",
+          "Membuat Korea Selatan menarik seluruh pasukan dari perbatasan secara sepihak",
+          "Mengakhiri seluruh sengketa maritim di Laut Kuning"
+        ],
+        ans: 0,
+        keyword: "Eskalasi bersenjata & keruntuhan kepercayaan",
+        exp: "Konfrontasi bersenjata dengan korban jiwa memperkeras sikap keamanan kedua pihak dan menutup peluang kerja sama yang bergantung pada kepercayaan."
+      },
+      {
+        id: 14, part: 2, diff: "HOTS • Sintesis",
+        q: "Mengapa puncak diplomasi seperti KTT Panmunjom (2018) dapat berlangsung cepat namun kerap diikuti kebuntuan setelah pertemuan lanjutan?",
+        options: [
+          "Karena perbedaan mendasar antara tuntutan denuklirisasi menyeluruh/terverifikasi di satu sisi dan tuntutan keringanan sanksi serta jaminan keamanan bertahap di sisi lain",
+          "Karena tidak ada media internasional yang meliput pertemuan puncak tersebut",
+          "Karena kedua Korea sepakat menghapus perbatasan darat sejak 2018",
+          "Karena isu nuklir sudah selesai sepenuhnya pada 2018"
+        ],
+        ans: 0,
+        keyword: "Asimetri prioritas denuklirisasi vs sanksi/keamanan",
+        exp: "Kebuntuan diplomasi sering muncul akibat perbedaan urutan langkah, verifikasi, dan imbal balik antara pelucutan program nuklir dan pelonggaran tekanan."
+      },
+      {
+        id: 15, part: 2, diff: "HOTS • Evaluasi",
+        q: "Penegasan Korea Utara pada dekade 2020-an yang menolak reunifikasi damai dan mendefinisikan relasi antar-Korea sebagai hubungan dua negara yang bermusuhan mengubah lanskap strategis karena...",
+        options: [
+          "Menggeser asumsi dasar kebijakan reunifikasi yang lama dipegang sebagian wacana politik Selatan dan mempertegas garis konfrontasi perbatasan serta persenjataan",
+          "Menjadikan Korea Utara bagian dari sistem pemerintahan Korea Selatan",
+          "Menghapus seluruh kebutuhan pertahanan sipil di Semenanjung Korea",
+          "Menyelesaikan seluruh isu rudal balistik di kawasan"
+        ],
+        ans: 0,
+        keyword: "Pergeseran paradigma reunifikasi ke konfrontasi terbuka",
+        exp: "Penolakan reunifikasi damai oleh Pyongyang mengubah kerangka rujukan hubungan antar-Korea dan memperkuat orientasi pencegahan militer."
+      },
+      {
+        id: 16, part: 2, diff: "HOTS • Sintesis",
+        q: "Dalam konteks persaingan strategis Amerika Serikat, Tiongkok, dan dinamika kerja sama Rusia–Korea Utara, dilema kebijakan luar negeri Korea Selatan terletak pada...",
+        options: [
+          "Menjaga aliansi keamanan utama dengan AS dan koordinasi trilateral sambil mengelola ketergantungan rantai pasok dan stabilitas regional tanpa memicu eskalasi tak terkendali",
+          "Memilih isolasi diplomatik penuh agar tidak berinteraksi dengan negara mana pun",
+          "Menggantikan seluruh mitra dagang global dengan satu negara saja",
+          "Mengabaikan seluruh dinamika keamanan di Laut Jepang dan Laut Kuning"
+        ],
+        ans: 0,
+        keyword: "Hedging strategis, aliansi & interdependensi ekonomi",
+        exp: "Seoul harus menyeimbangkan kebutuhan pencegahan keamanan melalui aliansi dengan realitas interdependensi ekonomi dan stabilitas kawasan."
+      },
+      {
+        id: 17, part: 2, diff: "HOTS • Kausalitas",
+        q: "Penguatan kerja sama keamanan trilateral Korea Selatan–Amerika Serikat–Jepang pada era modern didorong terutama oleh...",
+        options: [
+          "Kebutuhan koordinasi pertahanan rudal, berbagi informasi intelijen, dan respons bersama atas ancaman keamanan regional yang semakin kompleks",
+          "Kesamaan sistem pemerintahan monarki konstitusional di ketiga negara",
+          "Penghapusan seluruh sengketa sejarah masa lalu secara otomatis tanpa dialog",
+          "Keinginan membubarkan seluruh aliansi pertahanan di Indo-Pasifik"
+        ],
+        ans: 0,
+        keyword: "Koordinasi pencegahan regional trilateral",
+        exp: "Ancaman rudal dan dinamika keamanan kawasan mendorong ketiga negara memperkuat interoperabilitas, peringatan dini, dan koordinasi strategis."
+      },
+      {
+        id: 18, part: 2, diff: "HOTS • Evaluasi",
+        q: "Mengapa perdebatan mengenai kemungkinan pengembangan kapabilitas nuklir mandiri di Korea Selatan (meski berisiko tinggi) terkadang muncul dalam wacana publik saat ketegangan memuncak?",
+        options: [
+          "Sebagai refleksi kecemasan atas kredibilitas jaminan keamanan eksternal dan eskalasi ancaman nuklir, meskipun membawa risiko proliferasi, sanksi, dan ketegangan aliansi",
+          "Karena Korea Selatan tidak memiliki perjanjian keamanan apa pun dengan negara lain",
+          "Karena seluruh warga Korea Selatan sepakat mengabaikan implikasi hukum internasional",
+          "Karena senjata nuklir tidak memengaruhi hubungan diplomatik"
+        ],
+        ans: 0,
+        keyword: "Kecemasan keamanan vs biaya proliferasi/aliansi",
+        exp: "Wacana tersebut mencerminkan kegelisahan keamanan saat ancaman meningkat, namun berbenturan dengan komitmen non-proliferasi, biaya ekonomi, dan dampak aliansi."
+      },
+      {
+        id: 19, part: 2, diff: "HOTS • Sintesis",
+        q: "Jika mengaitkan krisis ekonomi 1997 dengan posisi geopolitik Korea Selatan pasca-krisis, perubahan kapasitas negara yang relevan adalah...",
+        options: [
+          "Reformasi ekonomi dan penguatan daya saing teknologi/industri memperkuat sumber daya nasional untuk berperan lebih aktif dalam diplomasi dan keamanan kawasan",
+          "Krisis 1997 membuat Korea Selatan tidak lagi memiliki kepentingan ekonomi di luar negeri",
+          "Pemulihan ekonomi menghilangkan seluruh pengaruh faktor geografis di Semenanjung Korea",
+          "Korea Selatan tidak lagi berpartisipasi dalam forum internasional"
+        ],
+        ans: 0,
+        keyword: "Kapabilitas ekonomi-teknologi & posisi regional",
+        exp: "Kapasitas ekonomi dan teknologi menopang daya tawar dan peran regional Korea Selatan, meski tidak menghapus kerentanan keamanan geografisnya."
+      },
+      {
+        id: 20, part: 2, diff: "HOTS • Evaluasi",
+        q: "Kesimpulan analitis paling tepat mengenai keamanan Semenanjung Korea sejak berakhirnya Perang Dingin hingga kini adalah...",
+        options: [
+          "Pola keamanan bergerak dalam siklus ketegangan dan diplomasi terbatas yang dipengaruhi kalkulasi rezim Korea Utara, aliansi keamanan, dan rivalitas kekuatan besar",
+          "Perdamaian abadi telah tercapai tanpa hambatan sejak 1991",
+          "Konflik di Semenanjung Korea hanya ditentukan oleh cuaca musiman",
+          "Kebijakan dalam negeri Korea Selatan tidak pernah bersinggungan dengan isu antar-Korea"
+        ],
+        ans: 0,
+        keyword: "Siklus keamanan & kalkulasi multi-aktor",
+        exp: "Dinamika keamanan Semenanjung Korea terus dibentuk oleh interaksi strategi keamanan Pyongyang, aliansi Seoul, dan kepentingan kekuatan besar regional."
+      },
+
+      // ---------------- BAGIAN 3: POLITIK, DEMOKRASI & KRISIS KONSTITUSI (No. 21 - 30) ----------------
+      {
+        id: 21, part: 3, diff: "HOTS • Kausalitas",
+        q: "Revolusi Lilin (2016–2017) menunjukkan bahwa krisis skandal kekuasaan di Korea Selatan dapat berkembang menjadi proses pemakzulan konstitusional karena...",
+        options: [
+          "Tekanan mobilisasi warga damai berskala luas bertemu dengan saluran hukum dan konstitusional yang berfungsi di parlemen serta Mahkamah Konstitusi",
+          "Pengambilalihan kekuasaan oleh militer tanpa proses hukum",
+          "Pembubaran Mahkamah Konstitusi sebelum putusan dibacakan",
+          "Tidak adanya ruang protes publik di pusat kota"
+        ],
+        ans: 0,
+        keyword: "Mobilisasi sipil + mekanisme konstitusional",
+        exp: "Aksi massa damai memperkuat akuntabilitas publik sementara Majelis Nasional dan Mahkamah Konstitusi menjalankan prosedur hukum pemakzulan."
+      },
+      {
+        id: 22, part: 3, diff: "HOTS • Evaluasi",
+        q: "Dalam krisis deklarasi darurat militer singkat pada Desember 2024 dan proses pemakzulan berikutnya pada 2025, pelajaran institusional utama bagi demokrasi Korea Selatan adalah...",
+        options: [
+          "Lembaga perwakilan dan prosedur konstitusional mampu menahan penyalahgunaan kekuasaan darurat, namun polarisasi politik yang dalam tetap menyisakan ketegangan sosial-politik",
+          "Deklarasi darurat militer selalu berhasil membubarkan demokrasi secara permanen",
+          "Polarisasi politik tidak ada lagi setelah krisis konstitusional terjadi",
+          "Pemakzulan hanya terjadi di negara tanpa konstitusi tertulis"
+        ],
+        ans: 0,
+        keyword: "Ketahanan prosedur vs polarisasi mendalam",
+        exp: "Peristiwa ini memperlihatkan fungsi kontrol konstitusional sekaligus menyingkap tajamnya perpecahan politik di tingkat elit dan masyarakat."
+      },
+      {
+        id: 23, part: 3, diff: "HOTS • Kausalitas",
+        q: "Mengapa isu korupsi dan penyalahgunaan pengaruh elit sering memicu kemarahan publik yang tajam di Korea Selatan?",
+        options: [
+          "Karena menyentuh tuntutan keadilan substantif, transparansi kekuasaan, dan kekecewaan atas ketimpangan peluang di tengah tekanan ekonomi masyarakat",
+          "Karena masyarakat Korea Selatan tidak menghargai supremasi hukum",
+          "Karena korupsi di negara tersebut selalu dilegalkan oleh undang-undang",
+          "Karena media massa dilarang memberitakan kasus pejabat tinggi"
+        ],
+        ans: 0,
+        keyword: "Keadilan substantif & akuntabilitas elit",
+        exp: "Skandal elit memperlebar jarak kepercayaan publik ketika warga menghadapi persaingan keras dan ketimpangan ekonomi sehari-hari."
+      },
+      {
+        id: 24, part: 3, diff: "HOTS • Sintesis",
+        q: "Jika membandingkan transisi demokrasi pasca-otoritarianisme dengan krisis politik 2016–2017 dan 2024–2025, pola kesinambungan yang paling menonjol adalah...",
+        options: [
+          "Warga dan lembaga demokrasi terus menguji batas kekuasaan eksekutif agar tetap tunduk pada aturan konstitusi dan kedaulatan rakyat",
+          "Kekuasaan eksekutif selalu bebas dari pengawasan parlemen dan pengadilan",
+          "Perubahan pemerintahan selalu dilakukan melalui kudeta militer yang sukses",
+          "Partisipasi warga hanya terjadi saat pemilihan umum lima tahunan"
+        ],
+        ans: 0,
+        keyword: "Kontestasi batas kekuasaan eksekutif & konstitusi",
+        exp: "Ketegangan antara kekuasaan eksekutif, pengawasan legislatif/yudisial, dan kedaulatan sipil menjadi ciri berulang dalam dinamika politik modern."
+      },
+      {
+        id: 25, part: 3, diff: "HOTS • Evaluasi",
+        q: "Polarisasi politik ekstrem di Korea Selatan berpotensi melemahkan kualitas demokrasi apabila...",
+        options: [
+          "Lawan politik dipersepsikan sebagai ancaman eksistensial sehingga kompromi kebijakan dan kepercayaan lintas kubu runtuh",
+          "Perbedaan pendapat diselesaikan melalui perdebatan kebijakan yang terbuka",
+          "Lembaga peradilan dan pemilu berjalan transparan",
+          "Warga aktif mengawasi kebijakan publik secara damai"
+        ],
+        ans: 0,
+        keyword: "Zero-sum politics & erosi kepercayaan lintas kubu",
+        exp: "Ketika politik berubah menjadi pertarungan hidup-mati antar-kubunya, konsensus lintas pemerintahan dan kepercayaan publik terhadap institusi melemah."
+      },
+      {
+        id: 26, part: 3, diff: "HOTS • Kausalitas",
+        q: "Keterkaitan antara ketidakpuasan ekonomi generasi muda dan dinamika politik domestik Korea Selatan tampak ketika...",
+        options: [
+          "Isu biaya hunian, pekerjaan layak, dan keadilan kesempatan memengaruhi arah dukungan pemilih serta kritik terhadap pemerintahan yang berkuasa",
+          "Kondisi ekonomi sama sekali tidak memengaruhi sikap politik warga negara",
+          "Generasi muda tidak memiliki hak pilih dalam pemilu nasional",
+          "Pemerintah tidak pernah merespons isu perumahan atau ketenagakerjaan"
+        ],
+        ans: 0,
+        keyword: "Ekonomi dapur, mobilitas sosial & perilaku pemilih",
+        exp: "Tantangan mobilitas sosial dan biaya hidup menjadi variabel penting yang membentuk frustrasi politik dan pergeseran dukungan elektoral."
+      },
+      {
+        id: 27, part: 3, diff: "HOTS • Sintesis",
+        q: "Dalam krisis konstitusional seperti upaya pemberlakuan darurat militer yang ditolak parlemen, mengapa kecepatan koordinasi legislatif dan kepatuhan aparat menjadi krusial?",
+        options: [
+          "Karena mencegah eskalasi koersif lebih lanjut dan menjaga agar sengketa kekuasaan tetap berada dalam koridor hukum dan konstitusi",
+          "Karena menggantikan peran Mahkamah Konstitusi secara permanen",
+          "Karena meniadakan kebutuhan transparansi publik",
+          "Karena memperpanjang masa jabatan eksekutif tanpa batas"
+        ],
+        ans: 0,
+        keyword: "Respons institusional cepat & kepatuhan konstitusional",
+        exp: "Kecepatan sidang parlemen dan kepatuhan pada prosedur hukum menentukan apakah krisis dapat diredam tanpa eskalasi kekerasan."
+      },
+      {
+        id: 28, part: 3, diff: "HOTS • Evaluasi",
+        q: "Banyaknya presiden Korea Selatan pasca-demokratisasi yang menghadapi skandal hukum, penyelidikan, atau pemakzulan menunjukkan bahwa...",
+        options: [
+          "Akuntabilitas pasca-kekuasaan berjalan lebih kuat dibanding era otoriter, namun tata kelola kekuasaan eksekutif dan relasi elit masih menyisakan kerentanan struktural",
+          "Sistem hukum Korea Selatan tidak pernah memeriksa pejabat tinggi",
+          "Jabatan presiden di Korea Selatan kebal terhadap seluruh proses hukum",
+          "Pemakzulan selalu menandakan runtuhnya seluruh aturan hukum negara"
+        ],
+        ans: 0,
+        keyword: "Penegakan akuntabilitas vs kerentanan tata kelola",
+        exp: "Proses hukum dan pemakzulan mencerminkan adanya mekanisme pertanggungjawaban, sekaligus menyoroti persoalan integritas dan konsentrasi kekuasaan."
+      },
+      {
+        id: 29, part: 3, diff: "HOTS • Sintesis",
+        q: "Apa tantangan utama dalam membangun rekonsiliasi politik pasca-krisis pemakzulan di masyarakat yang terbelah tajam?",
+        options: [
+          "Menjaga keadilan hukum yang imparsial sambil memulihkan kepercayaan publik dan mencegah balas dendam politik berulang pada siklus berikutnya",
+          "Menghapus seluruh catatan sejarah mengenai krisis politik tersebut",
+          "Melarang kritik publik terhadap kebijakan pemerintah baru",
+          "Membubarkan seluruh partai oposisi secara otomatis"
+        ],
+        ans: 0,
+        keyword: "Keadilan imparsial & pencegahan siklus balas dendam",
+        exp: "Rekonsiliasi berkelanjutan menuntut penegakan hukum yang adil dan kredibel tanpa mengubahnya menjadi instrumen balas dendam antar-faksi."
+      },
+      {
+        id: 30, part: 3, diff: "HOTS • Evaluasi",
+        q: "Sintesis paling tepat mengenai kondisi politik Korea Selatan pasca-Perang Dingin hingga kini adalah...",
+        options: [
+          "Demokrasi yang aktif dan berdaya tahan secara prosedural, namun terus bergulat dengan polarisasi tajam, skandal kekuasaan, dan tuntutan reformasi tata kelola",
+          "Sistem otoriter tertutup yang tidak mengalami perubahan sejak 1991",
+          "Demokrasi tanpa konflik kepentingan maupun perbedaan pandangan politik",
+          "Negara yang tidak lagi memiliki lembaga peradilan independen"
+        ],
+        ans: 0,
+        keyword: "Demokrasi prosedural aktif di tengah polarisasi",
+        exp: "Politik Korea Selatan menunjukkan kapasitas koreksi konstitusional yang kuat, tetapi menghadapi tantangan polarisasi dan kepercayaan lintas kelompok."
+      },
+
+      // ---------------- BAGIAN 4: DEMOGRAFI, SOSIAL & MASA DEPAN (No. 31 - 40) ----------------
+      {
+        id: 31, part: 4, diff: "HOTS • Kausalitas",
+        q: "Mengapa krisis angka kelahiran rendah di Korea Selatan tidak dapat dijelaskan hanya sebagai pilihan gaya hidup individual semata?",
+        options: [
+          "Karena keputusan menunda pernikahan atau memiliki anak sangat dipengaruhi tekanan biaya hunian, biaya pendidikan, jam kerja/budaya karier, dan ketidakpastian ekonomi",
+          "Karena warga Korea Selatan dilarang menikah oleh undang-undang",
+          "Karena jumlah penduduk Korea Selatan sudah menurun hingga di bawah seribu jiwa",
+          "Karena biaya hidup di seluruh wilayah Korea Selatan sangat murah dan tanpa persaingan"
+        ],
+        ans: 0,
+        keyword: "Determinan struktural keputusan keluarga",
+        exp: "Keputusan demografis erat kaitannya dengan insentif dan hambatan struktural seperti harga rumah, biaya pengasuhan/pendidikan, serta kondisi pasar kerja."
+      },
+      {
+        id: 32, part: 4, diff: "HOTS • Evaluasi",
+        q: "Mengapa insentif tunai jangka pendek saja sering kurang efektif membalikkan tren penurunan angka kelahiran di negara seperti Korea Selatan?",
+        options: [
+          "Karena tunjangan kecil sering kali tertutup oleh mahalnya harga properti, beban pendidikan privat, serta budaya kerja yang menyulitkan keseimbangan keluarga dan karier",
+          "Karena warga tidak pernah membutuhkan dukungan finansial saat membesarkan anak",
+          "Karena angka kelahiran tidak dipengaruhi oleh biaya perumahan atau waktu kerja",
+          "Karena bantuan tunai selalu menyebabkan lonjakan inflasi hyper-ekstrem seketika"
+        ],
+        ans: 0,
+        keyword: "Batas insentif tunai vs hambatan struktural biaya/waktu",
+        exp: "Tanpa perbaikan pada biaya perumahan, akses pengasuhan berkualitas, dan budaya kerja, bantuan finansial terbatas belum cukup mengubah keputusan jangka panjang."
+      },
+      {
+        id: 33, part: 4, diff: "HOTS • Kausalitas",
+        q: "Konsentrasi ekstrem penduduk, lapangan kerja, dan universitas unggulan di kawasan Metropolitan Seoul memicu lingkaran umpan balik berupa...",
+        options: [
+          "Lonjakan harga hunian dan persaingan ketat di pusat kota yang mendorong penyusutan populasi daerah sekaligus memperberat beban hidup warga perkotaan",
+          "Pemerataan kekayaan yang sempurna antara ibu kota dan seluruh provinsi",
+          "Penurunan harga tanah secara drastis di pusat bisnis Seoul",
+          "Berkurangnya minat pencari kerja terhadap kota-kota besar"
+        ],
+        ans: 0,
+        keyword: "Sentralisasi spasial, harga hunian & ketimpangan wilayah",
+        exp: "Sentralisasi peluang di kawasan metropolitan memperketat persaingan dan menaikkan biaya hidup, sementara daerah lain mengalami depopulasi."
+      },
+      {
+        id: 34, part: 4, diff: "HOTS • Sintesis",
+        q: "Jika krisis demografi (penyusutan usia produktif dan penuaan penduduk) berlanjut dalam jangka panjang, implikasi fiskal dan ekonomi yang paling serius adalah...",
+        options: [
+          "Tekanan pada sistem pensiun dan jaminan kesehatan lansia, perlambatan potensi pertumbuhan tenaga kerja, serta kebutuhan adaptasi produktivitas, otomasi, dan kebijakan migrasi",
+          "Menurunnya seluruh pengeluaran negara untuk layanan kesehatan",
+          "Bertambahnya proporsi penduduk usia muda secara otomatis tanpa perubahan kelahiran",
+          "Hilangnya kebutuhan inovasi teknologi"
+        ],
+        ans: 0,
+        keyword: "Tekanan fiskal penuaan & adaptasi produktivitas",
+        exp: "Perubahan piramida penduduk menuntut penyesuaian pembiayaan kesejahteraan lansia sekaligus peningkatan produktivitas per pekerja."
+      },
+      {
+        id: 35, part: 4, diff: "HOTS • Evaluasi",
+        q: "Istilah 'Hell Joseon' dan kecemasan generasi muda di tengah keberhasilan ekspor serta budaya populer global (Hallyu) menunjukkan adanya...",
+        options: [
+          "Kesenjangan antara citra keberhasilan makro/ekspor/budaya global dengan pengalaman sehari-hari sebagian warga terkait biaya hidup, persaingan, dan keterbatasan mobilitas sosial",
+          "Ketidaksesuaian antara data geografi dan nama negara",
+          "Bukti bahwa budaya populer tidak memiliki nilai ekonomi sama sekali",
+          "Penghapusan seluruh sektor pendidikan di Korea Selatan"
+        ],
+        ans: 0,
+        keyword: "Asimetri prestasi makro/budaya vs tekanan hidup mikro",
+        exp: "Keberhasilan ekspor dan budaya global tidak otomatis meratakan kesejahteraan mikro atau meredakan tekanan kompetisi hidup bagi seluruh lapisan."
+      },
+      {
+        id: 36, part: 4, diff: "HOTS • Kausalitas",
+        q: "Tekanan biaya pendidikan tinggi dan les privat yang sangat kompetitif di Korea Selatan berkaitan dengan krisis demografi karena...",
+        options: [
+          "Memperbesar estimasi biaya membesarkan dan menyiapkan masa depan anak sejak dini sehingga banyak pasangan membatasi jumlah anak atau menunda memiliki anak",
+          "Menghapus seluruh biaya sekolah sejak tingkat dasar hingga perguruan tinggi",
+          "Menurunkan standar kompetensi lulusan di pasar kerja",
+          "Mengurangi waktu belajar siswa secara drastis"
+        ],
+        ans: 0,
+        keyword: "Biaya pendidikan kompetitif & kalkulasi biaya anak",
+        exp: "Persaingan pendidikan yang ketat mendorong pengeluaran keluarga yang besar untuk persiapan anak, yang turut memengaruhi keputusan memiliki anak."
+      },
+      {
+        id: 37, part: 4, diff: "HOTS • Sintesis",
+        q: "Dalam merancang kebijakan mengatasi krisis sosial-demografi Korea Selatan modern, mengapa pendekatan lintas sektor (perumahan, ketenagakerjaan, pendidikan, dan kesetaraan gender) dinilai lebih relevan daripada pendekatan tunggal?",
+        options: [
+          "Karena krisis kelahiran dan tekanan sosial merupakan hasil interaksi berbagai faktor struktural yang saling menguatkan sehingga memerlukan solusi terkoordinasi",
+          "Karena masalah demografi hanya disebabkan oleh satu faktor tunggal yang sangat sederhana",
+          "Karena kebijakan ketenagakerjaan tidak berkaitan dengan pendapatan dan waktu keluarga",
+          "Karena kesetaraan di tempat kerja tidak memengaruhi partisipasi dan keputusan rumah tangga"
+        ],
+        ans: 0,
+        keyword: "Pendekatan sistemik lintas sektor",
+        exp: "Karena akar persoalan melibatkan biaya hunian, struktur kerja, biaya pendidikan, dan pembagian peran, penanganannya menuntut kebijakan terpadu."
+      },
+      {
+        id: 38, part: 4, diff: "HOTS • Evaluasi",
+        q: "Bila membandingkan krisis moneter 1997 dan krisis demografi masa kini, mengapa krisis demografi sering disebut lebih 'senyap' namun berdampak multidimensi jangka panjang?",
+        options: [
+          "Karena berlangsung bertahap tanpa guncangan pasar sesaat seperti krisis nilai tukar, namun mengubah struktur populasi, tenaga kerja, fiskal, dan tatanan sosial selama puluhan tahun",
+          "Karena krisis demografi tidak memengaruhi jumlah angkatan kerja maupun anggaran negara",
+          "Karena krisis moneter 1997 berlangsung selama seratus tahun tanpa pemulihan",
+          "Karena struktur usia penduduk tidak memengaruhi kebutuhan layanan publik"
+        ],
+        ans: 0,
+        keyword: "Sifat perlahan namun transformatif jangka panjang",
+        exp: "Krisis demografi berkembang perlahan dari tahun ke tahun, tetapi dampaknya meresap ke struktur ekonomi, fiskal, dan sosial lintas generasi."
+      },
+      {
+        id: 39, part: 4, diff: "HOTS • Sintesis",
+        q: "Bagaimana keterkaitan antara dinamika geopolitik/keamanan, stabilitas politik domestik, dan krisis sosial-demografi di Korea Selatan kontemporer?",
+        options: [
+          "Ketiganya saling memengaruhi: ketidakpastian keamanan dan polarisasi politik dapat mengalihkan energi kebijakan, sementara tekanan sosial-ekonomi memengaruhi kohesi dan legitimasi pemerintahan",
+          "Ketiganya berjalan di ruang yang sepenuhnya terpisah tanpa saling memengaruhi sama sekali",
+          "Stabilitas demografi hanya bergantung pada kebijakan luar negeri semata",
+          "Polarisasi politik selalu mempercepat penyelesaian krisis demografi"
+        ],
+        ans: 0,
+        keyword: "Interdependensi keamanan, politik & ketahanan sosial",
+        exp: "Ketahanan nasional kontemporer bergantung pada interaksi antara stabilitas keamanan, kohesi/tata kelola politik, dan kesejahteraan sosial-demografis."
+      },
+      {
+        id: 40, part: 4, diff: "HOTS • Sintesis",
+        q: "Sebagai sintesis akhir kajian Korea Selatan pasca-Perang Dingin hingga sekarang, pelajaran historis paling komprehensif yang dapat dirumuskan adalah...",
+        options: [
+          "Kemajuan ekonomi dan modernisasi pesat tidak menghilangkan kerentanan struktural; ketahanan bangsa ditentukan oleh kapasitas adaptasi kelembagaan, keadilan sosial, dan kematangan demokrasi menghadapi krisis berulang",
+          "Negara maju pasca-Perang Dingin bebas dari krisis ekonomi, keamanan, politik, maupun demografi",
+          "Sejarah kontemporer Korea Selatan hanya berupa pertumbuhan linear tanpa hambatan",
+          "Krisis masa lalu tidak pernah memiliki warisan pada kondisi masa kini"
+        ],
+        ans: 0,
+        keyword: "Sintesis adaptasi kelembagaan, keadilan & demokrasi",
+        exp: "Perjalanan Korea Selatan dari 1991 hingga era kontemporer menunjukkan bahwa kemajuan besar berjalan berdampingan dengan krisis yang menuntut pembaruan kelembagaan dan keadilan sosial berkelanjutan."
+      }
+    ];
+
+    let activePart = 1;
+    let activeDiff = "ALL";
+
+    function selectPart(partNum) {
+      activePart = partNum;
+      document.querySelectorAll(".part-btn").forEach((btn, idx) => {
+        const isCurrent = (idx + 1) === partNum;
+        btn.className = `part-btn px-4 py-3 rounded-2xl text-left border border-borderwarm font-semibold text-sm transition ${isCurrent ? 'bg-accentblue' : 'bg-paper hover:bg-white'}`;
+      });
+      document.getElementById("partFocusText").textContent = partFocusInfo[partNum];
+      renderBankQuestions();
+    }
+
+    function selectDifficulty(diff) {
+      activeDiff = diff;
+      document.querySelectorAll(".diff-btn").forEach(btn => {
+        const isSelected = btn.id === `diff-${diff}`;
+        btn.className = `diff-btn px-3 py-1.5 rounded-full text-xs font-semibold transition ${isSelected ? 'bg-ink text-white' : 'bg-white border border-borderwarm text-ink hover:bg-accentblue/60'}`;
+      });
+      renderBankQuestions();
+    }
+
+    function renderBankQuestions() {
+      const container = document.getElementById("questionsContainer");
+      const partItems = bankQuestions.filter(q => q.part === activePart);
+      const filtered = activeDiff === "ALL" ? partItems : partItems.filter(q => q.diff === activeDiff);
+
+      document.getElementById("questionCounterLabel").textContent =
+        `Bagian ${activePart} • Mode: ${activeDiff === "ALL" ? "Semua HOTS Analisis" : activeDiff} (${filtered.length} soal ditampilkan)`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="p-6 rounded-2xl bg-paper border border-borderwarm text-center text-sm text-muted">
+            Tidak ada soal pada kategori <strong>${activeDiff}</strong> di Bagian ${activePart}. Pilih kategori analisis lain atau klik <strong>Semua HOTS</strong>.
+          </div>
+        `;
+        return;
+      }
+
+      const optionLetters = ["A", "B", "C", "D"];
+      container.innerHTML = filtered.map(item => `
+        <div class="p-5 sm:p-6 rounded-2xl bg-paper border border-borderwarm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-white border border-borderwarm text-ink">Soal #${item.id}</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sandbadge text-sandtext">${item.diff}</span>
+            </div>
+            <span class="text-xs font-semibold text-muted">Kata kunci analisis: ${item.keyword}</span>
+          </div>
+
+          <p class="font-semibold text-ink text-base mb-4 leading-relaxed">${item.q}</p>
+
+          <div class="grid sm:grid-cols-2 gap-2.5 mb-4">
+            ${item.options.map((opt, idx) => `
+              <button onclick="checkAnswer(${item.id}, ${idx})" id="opt-${item.id}-${idx}" class="text-left px-3.5 py-2.5 rounded-xl bg-white border border-borderwarm text-sm text-ink hover:border-accentnavy transition flex items-start gap-2.5">
+                <span class="font-bold text-xs px-2 py-0.5 rounded bg-paper border border-borderwarm shrink-0">${optionLetters[idx]}</span>
+                <span>${opt}</span>
+              </button>
+            `).join("")}
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button onclick="toggleExplanation(${item.id})" class="text-xs font-bold px-3.5 py-2 rounded-xl bg-white border border-borderwarm text-accentnavy hover:bg-accentblue/40 transition">
+              Lihat / Sembunyikan Pembahasan Analisis
+            </button>
+            <span id="feedback-${item.id}" class="text-xs font-semibold"></span>
+          </div>
+
+          <div id="exp-${item.id}" class="hidden mt-4 p-4 rounded-xl bg-white border border-borderwarm text-sm text-muted leading-relaxed">
+            <p class="font-bold text-ink mb-1">Jawaban Analisis Terbaik: ${optionLetters[item.ans]}. ${item.options[item.ans]}</p>
+            <p>${item.exp}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function checkAnswer(qId, chosenIdx) {
+      const item = bankQuestions.find(q => q.id === qId);
+      const optionLetters = ["A", "B", "C", "D"];
+      const feedbackEl = document.getElementById(`feedback-${qId}`);
+
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById(`opt-${qId}-${i}`);
+        btn.classList.remove("bg-emerald-100", "border-emerald-600", "bg-rose-100", "border-rose-500");
+        if (i === item.ans) {
+          btn.classList.add("bg-emerald-100", "border-emerald-600");
+        } else if (i === chosenIdx && chosenIdx !== item.ans) {
+          btn.classList.add("bg-rose-100", "border-rose-500");
+        }
+      }
+
+      if (chosenIdx === item.ans) {
+        feedbackEl.className = "text-xs font-bold text-emerald-800";
+        feedbackEl.textContent = `Analisis Tepat! (${optionLetters[item.ans]})`;
+      } else {
+        feedbackEl.className = "text-xs font-bold text-rose-700";
+        feedbackEl.textContent = `Perlu ditinjau ulang. Jawaban terbaik: ${optionLetters[item.ans]}`;
+      }
+      document.getElementById(`exp-${qId}`).classList.remove("hidden");
+    }
+
+    function toggleExplanation(qId) {
+      document.getElementById(`exp-${qId}`).classList.toggle("hidden");
+    }
+
+    // =========================================================================
+    // KUIS EVALUASI HOTS (BAGIAN 5)
+    // =========================================================================
+    const evalQuizIds = [1, 11, 22, 31, 40]; // 5 soal HOTS lintas bagian
+    const evalAnswers = {};
+
+    function renderEvalQuiz() {
+      const container = document.getElementById("evalQuizContainer");
+      const letters = ["A", "B", "C", "D"];
+      const items = evalQuizIds.map(id => bankQuestions.find(q => q.id === id));
+
+      container.innerHTML = items.map((item, idx) => `
+        <div class="p-4 rounded-xl bg-white border border-borderwarm">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <span class="text-[11px] font-bold uppercase text-sandtext">${item.diff}</span>
+          </div>
+          <p class="text-sm font-semibold text-ink mb-2.5">${idx + 1}. ${item.q}</p>
+          <div class="grid sm:grid-cols-2 gap-2">
+            ${item.options.map((opt, oIdx) => `
+              <label class="flex items-start gap-2 text-xs sm:text-sm p-2 rounded-lg border border-borderwarm/80 hover:bg-paper cursor-pointer">
+                <input type="radio" name="eval-${item.id}" value="${oIdx}" onchange="evalAnswers[${item.id}] = ${oIdx}" class="accent-ink mt-1 shrink-0">
+                <span><strong>${letters[oIdx]}.</strong> ${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function gradeEvalQuiz() {
+      let correct = 0;
+      evalQuizIds.forEach(id => {
+        const item = bankQuestions.find(q => q.id === id);
+        if (evalAnswers[id] === item.ans) correct++;
+      });
+      const score = (correct / evalQuizIds.length) * 100;
+      document.getElementById("evalScoreOutput").textContent =
+        `Skor Analisis Kamu: ${score} / 100 (${correct} dari ${evalQuizIds.length} soal benar)`;
+    }
+
+    function resetEvalQuiz() {
+      Object.keys(evalAnswers).forEach(k => delete evalAnswers[k]);
+      document.getElementById("evalScoreOutput").textContent = "Skor belum dihitung";
+      renderEvalQuiz();
+    }
+
+    // =========================================================================
+    // NAVIGASI MOBILE & INISIALISASI
+    // =========================================================================
+    function toggleMobileMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    }
+
+    function setActiveNav(el) {
+      document.querySelectorAll(".nav-link").forEach(link => {
+        link.classList.remove("nav-active");
+      });
+      el.classList.add("nav-active");
+    }
+
+    renderTimelines();
+    document.getElementById("partFocusText").textContent = partFocusInfo[1];
+    renderBankQuestions();
+    renderEvalQuiz();
+  </script>
+</body>
+</html>
